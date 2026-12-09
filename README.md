@@ -4,11 +4,11 @@
 
 ![Powered by GitHub Actions](https://img.shields.io/badge/Powered%20by-GitHub%20Actions-blue?logo=githubactions&logoColor=white)
 
-[![Sanzen-in](https://live.staticflickr.com/65535/55342566891_70c02a3ef6_b.jpg)](https://www.flickr.com/photos/69096949@N08/55342566891/)
+[![Street Food Stall](https://live.staticflickr.com/65535/55026801413_54bf249eca_b.jpg)](https://www.flickr.com/photos/69096949@N08/55026801413/)
 
-**[Sanzen-in](https://www.flickr.com/photos/69096949@N08/55342566891/)**
+**[Street Food Stall](https://www.flickr.com/photos/69096949@N08/55026801413/)**
 
-> Ōhara, Kyoto, Japan
+> Vibrant street food stall located in Zhongshan Road in Xiamen, China
 
 
 ---
