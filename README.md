@@ -4,11 +4,11 @@
 
 ![Powered by GitHub Actions](https://img.shields.io/badge/Powered%20by-GitHub%20Actions-blue?logo=githubactions&logoColor=white)
 
-[![Sanzen-in](https://live.staticflickr.com/65535/55342566891_70c02a3ef6_b.jpg)](https://www.flickr.com/photos/69096949@N08/55342566891/)
+[![Great Ocean Road](https://live.staticflickr.com/65535/54996186306_9edc49d4fa_b.jpg)](https://www.flickr.com/photos/69096949@N08/54996186306/)
 
-**[Sanzen-in](https://www.flickr.com/photos/69096949@N08/55342566891/)**
+**[Great Ocean Road](https://www.flickr.com/photos/69096949@N08/54996186306/)**
 
-> Ōhara, Kyoto, Japan
+> Great Ocean Road - most iconic drive in Australia
 
 
 ---
