@@ -4,11 +4,11 @@
 
 ![Powered by GitHub Actions](https://img.shields.io/badge/Powered%20by-GitHub%20Actions-blue?logo=githubactions&logoColor=white)
 
-[![Little Hanoi](https://live.staticflickr.com/65535/54968914397_d076eb5dec_b.jpg)](https://www.flickr.com/photos/69096949@N08/54968914397/)
+[![Wat Chedi Luang](https://live.staticflickr.com/65535/54947609626_333f3297c2_b.jpg)](https://www.flickr.com/photos/69096949@N08/54947609626/)
 
-**[Little Hanoi](https://www.flickr.com/photos/69096949@N08/54968914397/)**
+**[Wat Chedi Luang](https://www.flickr.com/photos/69096949@N08/54947609626/)**
 
-> Vietnamese egg coffee shop in Ho Chi Minh City
+> Buddhist Temple in Chiang Mai, Thailand
 
 
 ---
